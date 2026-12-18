@@ -9,7 +9,7 @@ import (
 	"runtime"
 	"testing"
 
-	"github.com/luxfi/bridge/pkg/tenant"
+	"lux.network/bridge/pkg/tenant"
 )
 
 // TestTenantConfigValidates is the single guardrail this shim ships.
